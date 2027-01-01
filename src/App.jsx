@@ -10,7 +10,7 @@ function Section({ title, children }) {
 }
 
 function App() {
-  const { name, title, pdf, summary, links, experience, education, skills, volunteering } = resume
+  const { name, title, pdf, summary, links, experience, skills, projects, education, volunteering } = resume
 
   return (
     <main className="resume">
@@ -79,6 +79,37 @@ function App() {
           ))}
         </dl>
       </Section>
+
+      {projects && (
+        <Section title="Personal Projects">
+          {projects.map((project) => (
+            <article className="entry" key={project.name}>
+              <div className="entry-head">
+                <h3>{project.name}</h3>
+                {project.links && (
+                  <ul className="entry-links">
+                    {project.links.map((link) => (
+                      <li key={link.label}>
+                        <a href={link.href} target="_blank" rel="noopener noreferrer">
+                          {link.label}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+              {project.description && <p className="entry-desc">{project.description}</p>}
+              {project.highlights && (
+                <ul>
+                  {project.highlights.map((item, index) => (
+                    <li key={`${item}-${index}`}>{item}</li>
+                  ))}
+                </ul>
+              )}
+            </article>
+          ))}
+        </Section>
+      )}
 
       <Section title="Education">
         {education.map((ed) => (

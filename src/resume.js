@@ -70,12 +70,24 @@ const resume = {
     },
   ],
   skills: [
-    { category: 'Languages', items: 'TypeScript, React, Java, Go, Python' },
-    { category: 'Infrastructure', items: 'Git, Docker, Kubernetes, GitHub Workflows/Actions, CI/CD' },
     {
       category: 'AI',
       items:
-        'Coding Agents (GitHub Copilot/Claude Code/Codex), LLM agents (Strands SDK), RAG and vector search, hosting LLMs on GPUs (Ollama)',
+        'Coding Agents (GitHub Copilot, Claude Code, etc.), LLM agent development (Strands SDK), RAG and vector search, hosting LLMs on GPUs (Ollama)',
+    },
+    { category: 'Infrastructure', items: 'Git, Docker, Kubernetes, GitHub Actions, CI/CD' },
+    { category: 'Languages', items: 'TypeScript, Go, Java, Python' },
+  ],
+  projects: [
+    {
+      name: 'AeroPress Brew Timer',
+      links: [
+        { label: 'Overview', href: 'https://rebridge.github.io/aeropress-recipe-timer/' },
+        { label: 'Live App', href: 'https://rebridge.github.io/aeropress-recipe-timer/app/' },
+        { label: 'GitHub', href: 'https://github.com/rebridge/aeropress-recipe-timer' },
+      ],
+      description: 'DIY hardware timer and self hosted web app.',
+      highlights: ['Using coding agents for more than code (3D modeling, hardware debugging, etc.)', 'Integration of software and hardware', 'Self hosted web app'],
     },
   ],
   education: [

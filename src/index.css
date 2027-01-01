@@ -120,7 +120,22 @@ h2 {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
+  align-items: baseline;
   gap: 0 16px;
+}
+
+.entry ul.entry-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.9rem;
+}
+
+.section .entry-desc {
+  margin-top: 4px;
 }
 
 h3 {
