@@ -101,8 +101,8 @@ function App() {
               {project.description && <p className="entry-desc">{project.description}</p>}
               {project.highlights && (
                 <ul>
-                  {project.highlights.map((item) => (
-                    <li key={item}>{item}</li>
+                  {project.highlights.map((item, index) => (
+                    <li key={`${item}-${index}`}>{item}</li>
                   ))}
                 </ul>
               )}

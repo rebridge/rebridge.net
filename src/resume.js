@@ -86,12 +86,8 @@ const resume = {
         { label: 'Live App', href: 'https://rebridge.github.io/aeropress-recipe-timer/app/' },
         { label: 'GitHub', href: 'https://github.com/rebridge/aeropress-recipe-timer' },
       ],
-      description:
-        'A glanceable multi-step AeroPress brew timer built in two editions: a phone-first web app and a dedicated Raspberry Pi Pico 2 W counter device.',
-      highlights: [
-        'Web app: offline-capable PWA in plain HTML, CSS, and JavaScript with no build step or dependencies, using clock-derived timing, Screen Wake Lock, and audio/vibration cues; self-hosted in a hardened nginx Docker container over Tailscale and published to GitHub Pages.',
-        'Hardware edition: Raspberry Pi Pico 2 W wired to a 1.3" I2C OLED, rotary encoder, and passive buzzer inside a 3D-printed case, running non-blocking MicroPython firmware with a hardware-independent state machine unit-tested in CI.',
-      ],
+      description: 'PLACEHOLDER',
+      highlights: ['PLACEHOLDER', 'PLACEHOLDER'],
     },
   ],
   education: [
